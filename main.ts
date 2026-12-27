@@ -1,3 +1,3 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
-  const file = '/input/' + readdirSync('/input');
-  writeFileSync(file.replace(/in/g, 'out'), readFileSync(file, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
+  const path = '/input/' + readdirSync('/input');
+  writeFileSync(path.replace(/in/g, 'out'), readFileSync(path, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
